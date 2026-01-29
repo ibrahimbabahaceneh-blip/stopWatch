@@ -89,7 +89,8 @@ body{
         font-size: 10vw;
     }
     #display{
-        font-size: 10vw;
+        font-size: 9vw;
+        margin: 0 10px 20x 10px;
     }
     #btnBox{
         display: grid;
@@ -105,3 +106,4 @@ body{
         grid-area: startbtn;
     }
 }
+
