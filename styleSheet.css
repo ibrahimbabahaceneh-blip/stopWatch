@@ -92,6 +92,9 @@ body{
         font-size: 9vw;
         margin: 0 10px 20x 10px;
     }
+    #container{
+        width: 80%;
+    }
     #btnBox{
         display: grid;
         grid-template-columns: 1fr 1fr;
@@ -106,4 +109,5 @@ body{
         grid-area: startbtn;
     }
 }
+
 
