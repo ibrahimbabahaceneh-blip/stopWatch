@@ -1,0 +1,107 @@
+*{
+    margin: 0;
+    box-sizing: border-box;
+}
+body{
+    background-image: url(background.png);
+    background-position: start;
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+#Myh1{
+    color: white;
+    font-family: sans-serif;
+    border: 3px solid;
+    border-radius: 2em;
+    padding: 15px 30px;
+    margin-bottom: 20px;
+    font-size: 3rem;
+    backdrop-filter: blur(5px);
+    margin-top: 20vh;
+}
+#container{
+    border: 4px solid white;
+    border-radius: 2em;
+    width: clamp(150px, 70% , 450px);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 30px;
+    backdrop-filter: blur(5px);
+}
+#display{
+    color: white;
+    font-family: monospace;
+    font-size: 4em;
+    padding: 10px 10px 20px 10px;
+    margin-bottom: 20px;
+}
+#btnBox{
+    border: none;
+    width: 100%;
+    text-align: center;
+}
+#btnBox button{
+    color: white;
+    width: calc(30% - 10px);
+    height: 40px;
+    margin: 0 5px;
+    border: none;
+    border-radius: 0.5em;
+    transition: background-color 200ms, transform 200ms;
+}
+#start{
+    background-color: rgb(45, 120, 11);
+    font-size: large;
+    font-family: sans-serif;
+}
+#start:hover{
+    background-color: rgb(45, 120, 11, 0.7);
+    border: 1px solid white;
+    transform: scale(1.03 , 1.03);
+}
+#stop{
+    background-color: rgb(155, 31, 15);
+    font-size: large;
+    font-family: sans-serif;
+}
+#stop:hover{
+    background-color: rgb(155, 31, 15, 0.8);
+    border: 1px solid white;
+    transform: scale(1.03 , 1.03);    
+}
+#reset{
+    background-color: rgb(67, 116, 162);
+    font-size: large;
+    font-family: sans-serif;
+}
+#reset:hover{
+    background-color: rgb(67, 116, 162, 0.7);
+    border: 1px solid white;
+    transform: scale(1.03 , 1.03);
+}
+@media (max-width: 500px) {
+    #Myh1{
+        font-size: 10vw;
+    }
+    #display{
+        font-size: 10vw;
+    }
+    #btnBox{
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        grid-template-areas: "startbtn startbtn";
+        gap: 6px;
+    }
+    #btnBox button{
+        font-size: 4vw;
+        width: 100%;
+    }
+    #start{
+        grid-area: startbtn;
+    }
+}
